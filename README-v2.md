@@ -60,7 +60,7 @@ A dual-site campus network architecture designed, configured, and verified in **
 
 | Link | Local Interface | Peer Interface | Planned Subnet | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **R1 – R2 Point-to-Point** | `R1 Gi0/0/1` | `R2 Gi0/0/1` | `192.168.1.0/30` | `R1: 192.168.1.1/30`, `R2: 192.168.1.2/30` |
+| **R1 – R2 Point-to-Point** | `R1 Gi0/0/1` | `R2 Gi0/0/1` | `193.168.1.0/30` | `R1: 193.168.1.1/30`, `R2: 193.168.1.2/30` |
 
 ---
 
@@ -99,7 +99,7 @@ interface GigabitEthernet0/0/0.20
 !
 interface GigabitEthernet0/0/1
  description Point-to-Point WAN Link to R1
- ip address 192.168.1.2 255.255.255.252
+ ip address 193.168.1.2 255.255.255.252
  no shutdown
 !
 end
@@ -186,7 +186,7 @@ interface GigabitEthernet0/0/0.20
 !
 interface GigabitEthernet0/0/1
  description Point-to-Point WAN Link to R2
- ip address 192.168.1.1 255.255.255.252
+ ip address 193.168.1.1 255.255.255.252
  no shutdown
 !
 end
